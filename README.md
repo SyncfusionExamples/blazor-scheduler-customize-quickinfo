@@ -1,33 +1,50 @@
 # How to customize QuickInfo in Blazor Scheduler
 
-This quick start project demonstrates how to customize quick popups in the [Blazor Scheduler](https://www.syncfusion.com/blazor-components/blazor-scheduler), including tailoring quick info templates and modifying their appearance and behavior. It showcases advanced techniques for creating personalized and interactive popup experiences, helping developers enhance the scheduler interface to match application design and functionality requirements.
+This quick start project demonstrates how to customize quick popups in the [Blazor Scheduler](https://www.syncfusion.com/scheduler-sdk/blazor-scheduler), including tailoring quick info templates and modifying their appearance and behavior. It showcases advanced techniques for creating personalized and interactive popup experiences, helping developers enhance the scheduler interface to match application design and functionality requirements.
 
 ## Features
 
-- **Quick Popup Customization:** Modify quick info templates to display custom content
-- **Template Flexibility:** Create personalized quick info popup layouts
-- **Event Management:** Handle quick info interactions effectively
-- **Responsive Design:** Ensure quick popups display correctly across all devices
-- **Syncfusion Blazor Integration:** Utilize enterprise-grade scheduler capabilities
+- **Quick popup customization:** Modify quick info templates to display custom content
+- **Template flexibility:** Create personalized quick info popup layouts
+- **Event management:** Handle quick info interactions effectively
+- **Responsive design:** Ensure quick popups display correctly across all devices
+- **Syncfusion Blazor integration:** Utilize enterprise-grade scheduler capabilities
 
 ## Prerequisites
 
-* Visual Studio 2022
-* .NET 6.0 or higher
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## How to Run the Project
+## How to run the project
 
-1. Checkout this project to your local machine
-2. Open the solution file using Visual Studio 2022
-3. Build the solution to restore the required NuGet packages
-4. Press `F5` to start the application
+**Visual Studio 2026**:
 
-## Documentation
+* Checkout this project to a location in your disk.
+* Open the project (Wasm/Server -> `Quick_Info_Scheduler.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-- **Quick Info Template Guide:** https://blazor.syncfusion.com/documentation/scheduler/editor-template#quick-popups
-- **Online Examples:** https://blazor.syncfusion.com/demos/scheduler/quick-info-template?theme=fluent
+**Visual Studio Code**:
 
-## Blazor Scheduler Documentation
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the (Wasm/Server -> `Quick_Info_Scheduler.csproj`) file is located.
+* Restore the project dependencies:
 
-- **Introduction:** https://blazor.syncfusion.com/documentation/introduction
-- **Schedule Component:** https://blazor.syncfusion.com/documentation/schedule/getting-started
+```bash
+dotnet restore
+```
+
+* Run the application:
+
+```bash
+dotnet run
+```
+
+Open the URL displayed in the terminal after the application starts.
+
+## References
+
+- **Documentation:** https://help.syncfusion.com/scheduler-sdk/blazor/schedule/editor-template#quick-popups
+- **Online example:** https://blazor.syncfusion.com/demos/scheduler/quick-info-template?theme=fluent2
